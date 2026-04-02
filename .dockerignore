@@ -1,0 +1,17 @@
+# Datasets
+dataset/
+Dataset_BUSI_with_GT/
+
+# Git
+.git/
+.gitignore
+
+# Env
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
